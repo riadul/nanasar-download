@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#4fb4ff" />
+  <meta name="description" content="Nanasar the Dino Hero: a colourful run-and-jump dinosaur adventure for kids. Free the eggs, puff fruit-fire, ride Boomer the triceratops." />
+  <title>Nanasar the Dino Hero</title>
+  <link rel="icon" href="./icon.svg" />
+  <script type="module" crossorigin src="./assets/index-BZnCqLPO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B0n-tsrR.css">
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="hud" hidden>
+    <div class="hud-left">
+      <div id="hearts" class="hearts"></div>
+      <div class="hud-row"><span id="weapon" class="chip"></span><span id="bombs" class="chip"></span></div>
+      <div id="ride" class="chip ride" hidden></div>
+    </div>
+    <div class="hud-right">
+      <div id="eggs" class="chip big"></div>
+      <div id="fruits" class="chip"></div>
+      <div id="score" class="chip"></div>
+      <button id="pauseBtn" class="round" aria-label="Pause">II</button>
+    </div>
+    <div id="bossbar" class="bossbar" hidden><div id="bossfill"></div></div>
+  </div>
+  <div id="touch" hidden>
+    <div class="pad-left">
+      <button data-a="left" aria-label="Left">◀</button>
+      <button data-a="up" aria-label="Aim up">▲</button>
+      <button data-a="down" aria-label="Crouch">▼</button>
+      <button data-a="right" aria-label="Right">▶</button>
+    </div>
+    <div class="pad-right">
+      <button data-a="bomb" class="b-bomb" aria-label="Coconut">🥥</button>
+      <button data-a="shoot" class="b-shoot" aria-label="Puff">🔥</button>
+      <button data-a="jump" class="b-jump" aria-label="Jump">⤒</button>
+    </div>
+  </div>
+  <div id="banner"></div>
+  <div id="talk" hidden><div class="who"></div><div class="say"></div><div class="nexthint">▶</div></div>
+  <div id="screen"></div>
+  <div id="fade"></div>
+</body>
+</html>

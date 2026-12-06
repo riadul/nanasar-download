@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nanasar the Dino Hero (নানাসর): a free dinosaur adventure game for kids</title>
+<meta name="description" content="Nanasar the Dino Hero (ডাইনো হিরো নানাসর): a colourful run and jump dinosaur adventure for children. Free the eggs, puff fruit-fire, ride Boomer the triceratops and meet King Rex. 3 chapters, English and Bangla. Android, Windows, Linux and in the browser. Free, offline, no ads. By Abacus IT.">
+<meta name="keywords" content="nanasar, nanasar game, dino hero, dinosaur game, dino game, kids game, children game, dinosaur adventure, t-rex game, triceratops, run and jump, platformer, free game, offline game, bangla game, bangladesh, নানাসর, ডাইনোসর গেম, ডাইনো, বাচ্চাদের গেম, শিশুদের খেলা, বাংলা গেম">
+<meta property="og:title" content="Nanasar the Dino Hero (নানাসর)">
+<meta property="og:description" content="A little dinosaur. A big adventure. Free, offline, no ads.">
+<meta property="og:image" content="cover-en.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Baloo Da 2"; src: url("BalooDa2.ttf") format("truetype"); font-weight: 400 800; font-display: swap; }
+:root { --ink: #2a1640; --card: #fffaf0; --go: #5cc23c; --go-d: #3a8f22; --b1: #ff8a3d; --b1-d: #d2601a; --b2: #4aa8ff; --b2-d: #2577c9; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Baloo Da 2", "Noto Sans Bengali", system-ui, sans-serif; color: var(--ink); background: linear-gradient(#7cc8ff, #fff1b8) fixed; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 18px 16px 40px; }
+header { display: flex; align-items: center; gap: 14px; }
+header img { width: 68px; height: 68px; border-radius: 16px; }
+h1 { margin: 0; font-size: 40px; color: #3a8f22; line-height: 1; }
+.tag { margin: 2px 0 0; opacity: .8; }
+.lang { margin-left: auto; background: #fff; border: 0; border-radius: 12px; padding: 6px 14px; font: inherit; font-weight: 700; cursor: pointer; box-shadow: 0 3px 0 #d9c9a8; }
+.cover { width: 100%; border-radius: 22px; margin: 18px 0; box-shadow: 0 10px 30px rgba(40,20,60,.25); display: block; }
+.btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 10px 0 24px; }
+.btns a { display: block; text-decoration: none; color: #fff; font-weight: 800; font-size: 19px; text-align: center; border-radius: 18px; padding: 12px 10px 14px; }
+.btns small { display: block; font-size: 13px; font-weight: 500; opacity: .9; }
+.play { background: var(--go); box-shadow: 0 5px 0 var(--go-d); }
+.and { background: var(--b1); box-shadow: 0 5px 0 var(--b1-d); }
+.win, .lin { background: var(--b2); box-shadow: 0 5px 0 var(--b2-d); }
+.shots { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; }
+.shots img { height: 300px; border-radius: 18px; box-shadow: 0 6px 18px rgba(40,20,60,.2); }
+.card { background: var(--card); border-radius: 22px; padding: 18px 22px; margin: 18px 0; box-shadow: 0 5px 0 rgba(60,30,80,.12); }
+.card h2 { margin: 0 0 6px; } .card ul { margin: 6px 0; padding-left: 22px; line-height: 1.6; }
+footer { display: flex; align-items: center; gap: 10px; justify-content: center; margin-top: 26px; opacity: .85; flex-wrap: wrap; }
+footer img { width: 40px; height: 40px; } footer a { color: inherit; }
+body.en [data-l="bn"], body.bn [data-l="en"] { display: none !important; }
+</style>
+</head>
+<body class="en">
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <div><h1><span data-l="en">Nanasar the Dino Hero</span><span data-l="bn">ডাইনো হিরো নানাসর</span></h1>
+      <p class="tag"><span data-l="en">নানাসর · A little dinosaur. A big adventure.</span><span data-l="bn">ছোট্ট ডাইনোসর। বিশাল অভিযান।</span></p></div>
+    <button class="lang" id="lang">বাংলা</button>
+  </header>
+  <img class="cover" data-l="en" src="cover-en.jpg" alt="Nanasar the Dino Hero">
+  <img class="cover" data-l="bn" src="cover-bn.jpg" alt="ডাইনো হিরো নানাসর">
+  <div class="btns">
+    <a class="play" href="play/"><span data-l="en">▶ Play in the browser</span><span data-l="bn">▶ ব্রাউজারে খেলো</span><small data-l="en">any computer or tablet</small><small data-l="bn">যেকোনো কম্পিউটার বা ট্যাবলেট</small></a>
+    <a class="and" href="https://github.com/riadul/nanasar-download/releases/latest/download/Nanasar.apk"><span data-l="en">Android (APK)</span><span data-l="bn">অ্যান্ড্রয়েড (APK)</span><small>Android 8+</small></a>
+    <a class="win" href="https://github.com/riadul/nanasar-download/releases/latest/download/Nanasar-Setup-x64.exe"><span data-l="en">Windows</span><span data-l="bn">উইন্ডোজ</span><small>Windows 10 / 11</small></a>
+    <a class="lin" href="https://snapcraft.io/nanasar"><span data-l="en">Linux (Snap Store)</span><span data-l="bn">লিনাক্স (স্ন্যাপ স্টোর)</span><small>sudo snap install nanasar</small></a>
+  </div>
+  <div class="shots" data-l="en"><img src="en-06-bedtime.jpg" alt=""><img src="en-02-jungle.jpg" alt=""><img src="en-07-pip.jpg" alt=""><img src="en-03-boomer.jpg" alt=""><img src="en-08-raft.jpg" alt=""><img src="en-05-skreech.jpg" alt=""><img src="en-09-map.jpg" alt=""></div>
+  <div class="shots" data-l="bn"><img src="bn-06-bedtime.jpg" alt=""><img src="bn-02-jungle.jpg" alt=""><img src="bn-07-pip.jpg" alt=""><img src="bn-03-boomer.jpg" alt=""><img src="bn-08-raft.jpg" alt=""><img src="bn-05-skreech.jpg" alt=""><img src="bn-09-map.jpg" alt=""></div>
+  <div class="card" data-l="en">
+    <h2>A little dinosaur, a big adventure</h2>
+    <p>Bedtime in Dhaka. Sajid falls asleep with his toy dinosaur, Nanasar (when he was very small, Sajid called every dinosaur a "nanasar"), and his picture book opens like a door. Now Nanasar is a real little dinosaur, and King Rex has taken all the eggs of the valley to his castle on the volcano.</p>
+    <ul>
+      <li>10 lands, each with a big boss: Fern Jungle, Mushroom Forest, Coconut Beach, Volcano Valley, Sky Islands, Ice Peak, Crystal Cave, Desert Canyon, River Rapids and King Rex's Castle. About an hour of play</li>
+      <li>Ride Boomer the triceratops, fly on Pip, race down on a sled, a minecart and a raft, and run from a giant boulder</li>
+      <li>Every egg you free hatches into a baby dinosaur who follows you</li>
+      <li>Run, jump, puff fruit-fire, swish your tail and throw coconuts; free 12 eggs from bamboo cages</li>
+      <li>Triple puff, fast puff, big flame; Little Hero mode for small children</li>
+      <li>Made for young children: nobody dies (beaten dinosaurs see stars and run home), and a bridge appears if you keep falling</li>
+      <li>Colourful cartoon 3D dinosaurs, comic POW! and BONK!, a bedtime story with a happy ending</li>
+      <li>Keyboard, gamepad and touch; English and Bangla; free, offline, no ads, no account, no data collected</li>
+    </ul>
+  </div>
+  <div class="card" data-l="bn">
+    <h2>ছোট্ট ডাইনোসর, বিশাল অভিযান</h2>
+    <p>ঢাকায় ঘুমের সময়। সাজিদ তার খেলনা ডাইনোসর নানাসরকে নিয়ে ঘুমিয়ে পড়ে (ছোটবেলায় সাজিদ সব ডাইনোসরকে বলত "নানাসর"), আর তার ছবির বইটা খুলে যায় দরজার মতো। এখন নানাসর সত্যিকারের ছোট্ট ডাইনোসর, আর রাজা রেক্স উপত্যকার সব ডিম নিয়ে গেছে আগ্নেয়গিরির ওপরের দুর্গে।</p>
+    <ul>
+      <li>১০টি দেশ, প্রতিটিতে একটা বড় শত্রু: ফার্ন জঙ্গল, মাশরুম বন, নারকেল সৈকত, আগ্নেয়গিরির উপত্যকা, আকাশ দ্বীপ, বরফ চূড়া, স্ফটিক গুহা, মরু গিরিখাত, নদীর স্রোত আর রাজা রেক্সের দুর্গ। প্রায় এক ঘণ্টার খেলা</li>
+      <li>ট্রাইসেরাটপস বুমারে চড়ো, পিপের পিঠে ওড়ো, স্লেজ, খনির গাড়ি আর ভেলায় ছুটে চলো, বিশাল পাথর থেকে পালাও</li>
+      <li>প্রতিটা মুক্ত ডিম ফুটে একটা ছানা ডাইনোসর তোমার পিছু পিছু আসে</li>
+      <li>দৌড়াও, লাফাও, আগুন-ফুঁ দাও, লেজ ঘোরাও আর নারকেল ছোড়ো; বাঁশের খাঁচা থেকে ১২টা ডিম মুক্ত করো</li>
+      <li>তিন ফুঁ, দ্রুত ফুঁ, বড় আগুন; ছোটদের জন্য সহজ খেলা</li>
+      <li>ছোটদের জন্য বানানো: কেউ মরে না (দুষ্টু ডাইনোসররা মাথা ঘুরে বাড়ি পালায়), বারবার পড়ে গেলে একটা সেতু চলে আসে</li>
+      <li>রঙিন কার্টুন ডাইনোসর, কমিকের মতো পাও! বঙ্ক!, আর সুখের সমাপ্তির এক ঘুমের গল্প</li>
+      <li>কিবোর্ড, গেমপ্যাড আর টাচ; বাংলা আর ইংরেজি; সম্পূর্ণ ফ্রি, অফলাইন, কোনো বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না</li>
+    </ul>
+  </div>
+  <footer><img src="abacus-it.svg" alt="Abacus IT"><span><span data-l="en">Published by Abacus IT</span><span data-l="bn">প্রকাশক: অ্যাবাকাস আইটি</span> · <a href="https://abacusitbd.com">abacusitbd.com</a> · <a href="privacy/">Privacy</a></span></footer>
+</div>
+<script>
+function detect() {
+  try {
+    const langs = [...(navigator.languages || []), navigator.language].filter(Boolean).map((l) => l.toLowerCase());
+    if (langs.some((l) => l.startsWith("bn"))) return "bn";
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    if (tz === "Asia/Dhaka" || tz === "Asia/Dacca") return "bn";
+  } catch (e) {}
+  return "en";
+}
+function set(l) {
+  document.body.className = l; document.documentElement.lang = l;
+  document.getElementById("lang").textContent = l === "bn" ? "English" : "বাংলা";
+  try { localStorage.setItem("dh.site.lang", l); } catch (e) {}
+}
+let saved = null; try { saved = localStorage.getItem("dh.site.lang"); } catch (e) {}
+set(saved || detect());
+document.getElementById("lang").onclick = () => set(document.body.className === "bn" ? "en" : "bn");
+</script>
+</body>
+</html>
